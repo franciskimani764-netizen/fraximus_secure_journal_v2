@@ -1,0 +1,16 @@
+[theme]
+base="dark"
+primaryColor="#D4AF37"
+backgroundColor="#071A36"
+secondaryBackgroundColor="#102F50"
+textColor="#F5F0E6"
+font="sans serif"
+
+[server]
+headless = true
+enableCORS = true
+enableXsrfProtection = true
+maxUploadSize = 12
+
+[browser]
+gatherUsageStats = false
